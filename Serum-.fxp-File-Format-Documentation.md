@@ -32,7 +32,7 @@ The structure is as follows:
 
 ```
 43 63 6E 4B    // 'CcnK'   Chunk ID
-00 00 19 3A // Chunk Size (Big-Endian) = 6458 bytes total file size
+00 00 19 3A    // Chunk Size (Big-Endian) = 6458 bytes total file size
 46 50 43 68    // 'FPCh'   Chunk Type
 00 00 00 01    // Version = 1
 58 66 73 58    // 'XfsX'   Serum Plugin Identifier
