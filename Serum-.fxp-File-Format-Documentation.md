@@ -96,13 +96,6 @@ All information here is derived from independent analysis of `.fxp` files create
 
 ---
 
-## References
-
-- [Steinberg VST FXP/FXB Format (unofficial resources)](https://github.com/surge-synthesizer/surge/wiki/FXP-and-FXB-File-Formats)  
-- [Xfer Serum Product Page](https://xferrecords.com/products/serum)  
-
----
-
 ## Contributions Welcome
 
 This documentation will evolve as more is discovered. Community contributions and responsible testing are encouraged.
