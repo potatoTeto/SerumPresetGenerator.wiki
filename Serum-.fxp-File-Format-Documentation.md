@@ -13,9 +13,9 @@ Serum `.fxp` preset files follow the **VST FXP Chunk format**, with plugin-speci
 The structure is as follows:
 
 | Bytes | Purpose               | Description                           |
-|-------|----------------------|---------------------------------------|
+|-------|-----------------------|-------------------------------------|
 | 4     | Chunk ID              | `"CcnK"` magic identifier (standard FXP) |
-| 4     | Chunk Size (Big-Endian) | Size of the following chunk data (excluding first 8 bytes) |
+| 4     | Chunk Size (Big-Endian) | Total size of the entire file including these 8 bytes |
 | 4     | Chunk Type            | `"FPCh"` indicating FXP in chunk format |
 | 4     | Version               | Commonly `0x00000001` (decimal 1) |
 | 4     | Plugin ID             | `"XfsX"` (Serum-specific identifier) |
@@ -32,7 +32,7 @@ The structure is as follows:
 
 ```
 43 63 6E 4B    // 'CcnK'   Chunk ID
-00 00 19 3A    // Chunk Size (Big-Endian) = 6458 bytes following
+00 00 19 3A // Chunk Size (Big-Endian) = 6458 bytes total file size
 46 50 43 68    // 'FPCh'   Chunk Type
 00 00 00 01    // Version = 1
 58 66 73 58    // 'XfsX'   Serum Plugin Identifier
