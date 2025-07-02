@@ -66,13 +66,6 @@ The structure is as follows:
 
 ---
 
-## Notes on Chunk Size
-
-- The 4-byte **Chunk Size** field indicates the number of bytes following the first 8 bytes (i.e., size of `ChunkType` through the end of the file).
-- Total file size = `Chunk Size` + 8 bytes.
-
----
-
 ## Current Understanding Summary
 
 ✅ FXP header follows Steinberg's standard chunk-based structure.  
